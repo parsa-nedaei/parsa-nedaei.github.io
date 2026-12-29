@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d0a">
+  <meta name="description" content="Digital identity card and professional profile.">
+  <title>Parsa Nedaei — Digital Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="screen-noise" aria-hidden="true"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Return to top"><span class="mark">▣</span> IDENTITY.SYS</a>
+      <div class="system-status"><span class="status-dot"></span> SYSTEM ONLINE <span class="status-divider">/</span> <span id="clock">--:--:--</span></div>
+    </header>
+
+    <section class="intro" id="home">
+      <p class="eyebrow">PERSONAL DATA TERMINAL <span>v.01.26</span></p>
+      <h1>Digital identity<span class="cursor">_</span></h1>
+      <p class="intro-copy">A compact interface to my academic work, technical interests and professional presence.</p>
+    </section>
+
+    <section class="card-stage" aria-label="Interactive digital identity card">
+      <div class="card-hint"><span class="hint-key">CLICK / TAP</span> TO ROTATE ID CARD <span class="hint-arrow">↻</span></div>
+      <div class="card-wrap" id="cardWrap">
+        <article class="id-card" id="idCard" tabindex="0" role="button" aria-label="Flip identity card. Currently showing front.">
+          <section class="card-face card-front">
+            <div class="card-grid"></div>
+            <div class="card-top"><span>PERSONAL IDENTIFICATION</span><span class="chip">PN / 001</span></div>
+            <div class="front-main">
+              <div class="portrait" aria-label="Portrait placeholder"><span class="portrait-symbol">P<span>N</span></span><small>NO IMAGE<br>REGISTERED</small></div>
+              <div class="identity-copy">
+                <p class="micro-label">IDENTITY HOLDER</p>
+                <h2>PARSA<br>NEDAEI</h2>
+                <p class="role">PhD Student · Electrical Engineering</p>
+                <p class="institution">Amirkabir University of Technology<br><span>Telecommunication Systems</span></p>
+              </div>
+            </div>
+            <div class="card-bottom">
+              <div><span class="micro-label">IDENTITY CLASS</span><strong>RESEARCH / ENGINEERING</strong></div>
+              <div class="id-code"><span class="micro-label">ACCESS CODE</span><strong>PN-EE-2026</strong></div>
+            </div>
+            <div class="corner-stamp">AUTH<br>01</div>
+          </section>
+
+          <section class="card-face card-back" aria-hidden="true">
+            <div class="card-grid"></div>
+            <div class="card-top"><span>PROFILE DATA / REVERSE</span><span class="chip">PN / 001</span></div>
+            <div class="back-content">
+              <div class="back-heading"><span class="micro-label">RESEARCH & INTERESTS</span><span class="tiny-line"></span></div>
+              <div class="interest-list">
+                <span>Information & Coding Theory</span><span>Cryptology</span><span>Telecommunication Systems</span><span>Signal Processing</span><span>Operating Systems</span>
+              </div>
+              <div class="back-heading education-heading"><span class="micro-label">EDUCATION</span><span class="tiny-line"></span></div>
+              <div class="education-item"><b>PhD</b><span>Electrical Engineering · Telecommunication Systems</span></div>
+              <div class="education-item"><b>MSc</b><span>Photonics · Shahid Beheshti University</span></div>
+              <div class="education-item"><b>BSc</b><span>Electrical Engineering · University of Isfahan</span></div>
+            </div>
+            <div class="back-footer"><span>END OF RECORD</span><span>◈ VERIFIED PROFILE DATA</span></div>
+          </section>
+        </article>
+      </div>
+      <div class="card-controls"><span><kbd>ENTER</kbd> / <kbd>SPACE</kbd> FLIP</span><span class="flip-state" id="flipState">FRONT SIDE</span></div>
+    </section>
+
+    <section class="links-section" aria-labelledby="links-title">
+      <div class="section-heading"><h2 id="links-title">NETWORK CONNECTIONS</h2><span>01 — 04</span></div>
+      <nav class="link-grid" aria-label="Professional links">
+        <a class="network-link" href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener noreferrer"><span class="link-icon">⌘</span><span><b>GITHUB</b><small>CODE / PROJECTS</small></span><span class="external">↗</span></a>
+        <a class="network-link" href="https://www.linkedin.com/in/YOUR_LINKEDIN/" target="_blank" rel="noopener noreferrer"><span class="link-icon">in</span><span><b>LINKEDIN</b><small>PROFESSIONAL NETWORK</small></span><span class="external">↗</span></a>
+        <a class="network-link" href="mailto:YOUR_EMAIL@example.com"><span class="link-icon">@</span><span><b>EMAIL</b><small>DIRECT COMMUNICATION</small></span><span class="external">↗</span></a>
+        <a class="network-link" href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer"><span class="link-icon">∑</span><span><b>GOOGLE SCHOLAR</b><small>PUBLICATIONS / CITATIONS</small></span><span class="external">↗</span></a>
+      </nav>
+    </section>
+
+    <footer class="footer"><span>© <span id="year"></span> PARSA NEDAEI</span><span>DESIGNED FOR THE OPEN NETWORK <span class="footer-cursor">▋</span></span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
