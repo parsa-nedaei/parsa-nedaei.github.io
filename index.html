@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Persia · ID Card</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scene">
+ <div class="card" id="card" tabindex="0" role="group" aria-label="ID card. Press Enter to flip.">
+  <section class="face front">
+   <canvas></canvas>
+   <div class="top"><span>RESEARCHER ID</span></div>
+   <div class="avatar" id="avatar"><span></span></div>
+   <h1 id="name"></h1>
+   <h2>FIELDS OF INTEREST</h2><ul class="tags" id="interests"></ul>
+   <h2>EDUCATION</h2><div id="education"></div>
+  </section>
+  <section class="face back">
+   <canvas></canvas>
+   <div class="top"><span>LINKS</span></div>
+   <nav class="links" id="links"></nav>
+  </section>
+ </div>
+</div>
+<p class="hint">DRAG TO SPIN · CLICK TO FLIP</p>
+<button id="motion" type="button" hidden>Enable motion</button>
+<script src="config.js"></script>
+<script src="card.js"></script>
+</body>
+</html>
