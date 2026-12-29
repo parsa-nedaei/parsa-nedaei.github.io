@@ -5,7 +5,7 @@ let flipped = false;
 function flipCard() {
   flipped = !flipped;
   card.classList.toggle('is-flipped', flipped);
-  card.style.transform = '';
+  card.style.transform = ''; 
   flipState.textContent = flipped ? 'REVERSE SIDE' : 'FRONT SIDE';
   card.setAttribute('aria-label', `Flip identity card. Currently showing ${flipped ? 'back' : 'front'}.`);
   card.querySelector('.card-front').setAttribute('aria-hidden', String(flipped));
